@@ -1,0 +1,1 @@
+Follow [AGENTS.md](../AGENTS.md) and [PRIVACY-AND-SAFETY.md](../PRIVACY-AND-SAFETY.md). This repo holds management companions for the book *Transitioning into a Software Development Manager*. Each chapter companion's role card is in `role-cards/`, and its prompts, templates and practice are in `companions/<chapter>/`. Advise and draft, and leave people decisions to the manager.

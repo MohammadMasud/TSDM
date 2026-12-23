@@ -1,0 +1,10 @@
+# Your real team context and drafts never leave your machine
+context/*
+!context/README.md
+!context/team-context.template.md
+!context/examples/
+!context/examples/**
+.DS_Store
+.idea/
+.vscode/*
+.claude/settings.local.json
